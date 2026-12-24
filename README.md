@@ -2,67 +2,47 @@
 
 Dans ce projet de cours, nous avons développé une application web pour jouer à Blokus. C’est un travail de groupe.
 
-On peut jouer à plusieurs sur une même machine, affronter des IA, sauvegarder et charger une partie. Le README d’origine cite Flask, Python, sockets, SQLite, HTML, CSS et JavaScript.
+On peut jouer à plusieurs sur une même machine, affronter des IA, sauvegarder et charger une partie. Le projet utilise Flask, Python, sockets, SQLite, HTML, CSS et JavaScript.
 
 ## Langages utilisés
 
 - JavaScript
-
 - Python
-
 - HTML
-
 - CSS
 
 ## Images
 
-Capture de la répartition du travail :
+![Répartition du travail](docs/workload.png)
 
-![Workload](docs/capture-2025-01-07.png)
+Ce schéma répartit le travail : base de données, serveur Flask, site, boucle de jeu, IA et documents. Les couleurs indiquent Louis, Tom, Louan et Sylvain.
 
-![Workload](docs/workload.png)
+![Modèle de données](docs/MCD.svg)
 
-Modèle de données :
-
-![MCD](docs/MCD.svg)
-
-Grille et pièces :
+Ce modèle conceptuel montre les pièces, les coups, les joueurs, les parties et les langues, avec leurs associations.
 
 ![Grille](docs/grid.png)
 
+Cette image montre le fond de la grille de jeu.
+
 ![Fond des pièces](docs/backgrouns.png)
 
-![Pièce 1 bleue](docs/pieces/piece_1B.png)
+Cette image montre un petit fond beige utilisé derrière les pièces.
 
-![Pièce 5 jaune](docs/pieces/piece_5J.png)
+![Pièce bleue](docs/pieces/piece_1B.png)
 
-![Pièce 9 rouge](docs/pieces/piece_9R.png)
+Cette image montre une pièce bleue de Blokus.
 
-![Pièce 21 verte](docs/pieces/piece_21V.png)
-
-Photos des membres, telles qu’elles figurent dans le site :
-
-![Louan](docs/Louan.jpg)
-
-![Louis](docs/Louis.jpg)
-
-![Sylvain](docs/Sylvain.jpg)
-
-![Tom](docs/Tom.jpg)
-
-![Séparateur CSS](docs/SeparatorCss.jpg)
+[TO_ADD] capture de l’application en cours de partie
 
 ## Membres
 
 - Tom Pourret
-
 - Louis Tournadre
-
 - Louan Wargnye
-
 - Sylvain WOZNY
 
-Anne Drevet et Anne-Claire Heurtel sont aussi membres étudiants du dépôt d’origine.
+Anne Drevet et Anne-Claire Heurtel sont aussi membres étudiants du projet.
 
 Ce n’est pas un travail solo.
 
@@ -76,15 +56,15 @@ Ce projet n’est pas vibecodé.
 
 [TOVERIFY]
 
-Prérequis indiqués : Python 3.10, Flask et les dépendances du projet.
+Prérequis : Python 3.10, Flask et les dépendances du projet.
 
 ```bash
 pip install -r requirements.txt
 flask run
 ```
 
-Le README d’origine indique ensuite la page `127.0.0.1:5000/index`.
+Page indiquée : `127.0.0.1:5000/index`.
 
-## Limites
+## Mise en avant
 
-Les commandes de lancement viennent du README d’origine et restent à vérifier.
+Le projet met en avant un jeu de plateau jouable dans le navigateur, avec sauvegarde, IA et interface web.
