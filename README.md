@@ -1,23 +1,90 @@
 # Blokus — PPII S5
 
-## Présentation
+Dans ce projet de cours, nous avons développé une application web pour jouer à Blokus. C’est un travail de groupe.
 
-Projet de groupe PPII du semestre 5. Le dépôt GitLab `projets/2425/ppii-s5/grp14` contient une application web pour jouer à Blokus : plusieurs joueurs sur une même machine, des IA, sauvegarde et chargement d'une partie. Le README d'origine cite Flask, Python, sockets, SQLite, HTML, CSS et JavaScript. Langages observés : JavaScript, Python, HTML, CSS. Branches observées : `main` et `FusJsServ`. La branche par défaut est `FusJsServ`. Le README d'origine nomme Tom Pourret, Louis Tournadre, Louan Wargnye et Sylvain Wozny. Les comptes étudiants Anne Drevet et Anne-Claire Heurtel sont aussi membres du dépôt GitLab.
+On peut jouer à plusieurs sur une même machine, affronter des IA, sauvegarder et charger une partie. Le README d’origine cite Flask, Python, sockets, SQLite, HTML, CSS et JavaScript.
 
-## Image
+## Langages utilisés
 
-Aucune image n'est ajoutée. La colonne Images du suivi est vide.
+- JavaScript
+
+- Python
+
+- HTML
+
+- CSS
+
+## Images
+
+Capture de la répartition du travail :
+
+![Workload](docs/capture-2025-01-07.png)
+
+![Workload](docs/workload.png)
+
+Modèle de données :
+
+![MCD](docs/MCD.svg)
+
+Grille et pièces :
+
+![Grille](docs/grid.png)
+
+![Fond des pièces](docs/backgrouns.png)
+
+![Pièce 1 bleue](docs/pieces/piece_1B.png)
+
+![Pièce 5 jaune](docs/pieces/piece_5J.png)
+
+![Pièce 9 rouge](docs/pieces/piece_9R.png)
+
+![Pièce 21 verte](docs/pieces/piece_21V.png)
+
+Photos des membres, telles qu’elles figurent dans le site :
+
+![Louan](docs/Louan.jpg)
+
+![Louis](docs/Louis.jpg)
+
+![Sylvain](docs/Sylvain.jpg)
+
+![Tom](docs/Tom.jpg)
+
+![Séparateur CSS](docs/SeparatorCss.jpg)
+
+## Membres
+
+- Tom Pourret
+
+- Louis Tournadre
+
+- Louan Wargnye
+
+- Sylvain WOZNY
+
+Anne Drevet et Anne-Claire Heurtel sont aussi membres étudiants du dépôt d’origine.
+
+Ce n’est pas un travail solo.
 
 ## Rôle
 
-Projet de groupe. Ce n'est pas un travail solo. Coauteurs nommés dans le README d'origine : Tom Pourret, Louis Tournadre, Louan Wargnye. Rôle indiqué par Sylvain WOZNY : front end CSS/HTML, conception du fonctionnement. Le suivi marque ce projet comme non vibecodé.
+J’ai fait le front end CSS/HTML, et j’ai participé à la conception du fonctionnement.
 
-## Lancement
+Ce projet n’est pas vibecodé.
 
-Le lancement n'est pas renseigné. La colonne Lancement du suivi est vide. Les commandes éventuellement présentes dans le dépôt d'origine n'ont pas été reprises ni vérifiées.
+## Pour lancer
+
+[TOVERIFY]
+
+Prérequis indiqués : Python 3.10, Flask et les dépendances du projet.
+
+```bash
+pip install -r requirements.txt
+flask run
+```
+
+Le README d’origine indique ensuite la page `127.0.0.1:5000/index`.
 
 ## Limites
 
-La branche par défaut n'est pas `main`. Le code n'étant pas copié, aucune branche par défaut GitHub n'a été réglée sur le contenu du projet.
-
-Ce dépôt GitHub est privé. Il contient seulement ce README. Le code du projet n'a pas été copié. Le passage en public n'est pas autorisé.
+Les commandes de lancement viennent du README d’origine et restent à vérifier.
