@@ -1,3 +1,5 @@
+[En Construction] [English Version in Construction : README_ENGLISH.md]
+
 # Blokus — PPII S5
 
 Dans ce projet de cours, nous avons développé une application web pour jouer à Blokus. C’est un travail de groupe.
